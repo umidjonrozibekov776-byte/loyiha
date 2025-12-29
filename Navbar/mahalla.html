@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahallalar</title>
+</head>
+
+<body>
+    <section class="th-section">
+        <div class="container">
+            <h2 class="main-center">Mahallalar</h2>
+            <div class="senter">
+                <input type="search" placeholder="qidiruv" id="search">
+                <button id="btn3">Qidirish</button>
+                <div id="result"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+            const searchInput = document.getElementById("search");
+            const button = document.getElementById("btn3");
+            const result = document.getElementById("result");
+            const sidebar = document.querySelector(".click2");
+            const closeBtn = document.querySelector(".close-btn");
+            const menuBtn = document.querySelector(".menu-btn");
+
+            // 🔍 Qidiruv
+            button.addEventListener("click", () => {
+                const text = searchInput.value.trim();
+
+                if (!text) {
+                    result.textContent = "Hech narsa kiritilmadi!";
+                    result.style.color = "red";
+                } else {
+                    result.textContent = `Qidiruv natijasi: ${text}`;
+                    result.style.color = "green";
+                }
+            });
+
+            // 📱 Sidebar ochish
+            menuBtn.addEventListener("click", () => {
+                sidebar.style.display = "flex";
+            });
+
+            // ❌ Sidebar yopish
+            closeBtn.addEventListener("click", () => {
+                sidebar.style.display = "none";
+            });
+        })
+    </script>
+</body>
+
+</html>

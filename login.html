@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in || Royxatdan otish</title>
+    <link rel="shortcut icon" href="./account.png" type="image/x-icon">
+</head>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    body {
+        display: block;
+        justify-content: center;
+        width: 100%;
+        background-image: url(https://4kwallpapers.com/images/wallpapers/dark-purple-3840x2160-17330.png);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: fixed;
+        background-size: cover;
+        color: #ffffff;
+    }
+
+    h1 {
+        margin-top: 40px;
+        text-align: center;
+        margin-bottom: 80px;
+    }
+
+    .card {
+        backdrop-filter: blur(30px);
+        align-items: baseline;
+        border-radius: 30px;
+        width: 400px;
+        height: 400px;
+        display: flex;
+        justify-content: center;
+        margin: 0 auto;
+    }
+
+    #form-data {
+        margin-top: 80px;
+        align-items: center;
+    }
+
+    input {
+        padding: 10px 50px;
+        border: none;
+        border-radius: 30px;
+    }
+
+    #form-data input:hover {
+        cursor: pointer;
+    }
+
+
+    .card button {
+        transition: background-color 0.6s ease;
+        margin-top: 30px;
+        padding: 10px 115px;
+        border-radius: 30px;
+        border: none;
+        cursor: pointer;
+    }
+
+    .card button:hover {
+        transition: background-color 0.6s ease-out;
+        background-color: #8A2CFF;
+        transition: ease-in (0.9s);
+        color: #ffffff;
+    }
+
+
+    img {
+        margin-top: 100px;
+        display: flex;
+        justify-content: center;
+    }
+
+    @media (max-width: 360px) {
+        h1 {
+            font-size: 24px;
+        }
+
+        .card {
+            width: 95%;
+            padding: 20px 10px;
+        }
+
+        input {
+            font-size: 13px;
+            padding: 8px 12px;
+        }
+
+        .card button {
+            font-size: 14px;
+            padding: 10px;
+        }
+    }
+</style>
+
+<body class="Login-page">
+
+
+    <h1>Log in</h1>
+
+    <div class="card">
+        <form action="./index.html" id="form-data">
+            <div class="input-box">
+                <label for="name">name:</label>
+                <br>
+                <input type="text" name="name" id="name" placeholder="enter name" required>
+                <br>
+            </div>
+            <div class="input-box">
+                <label for="Email">Email:</label>
+                <br>
+                <input type="email" name="name3" id="name3" placeholder="enter your Email" required>
+                <br>
+            </div>
+            <div class="input-box">
+                <label for="password">password:</label>
+                <br>
+                <input type="password" name="name2" id="name2" placeholder="enter your password" required>
+                <br>
+            </div>
+            <button type="submit" class="btn">Login</button>
+            <p class="parag"></p>
+        </form>
+    </div>
+
+
+
+
+
+
+    <script>
+
+        try {
+            let age = + prompt("Yoshingizni kiriting:");
+            if (isNaN(age)) {
+                throw new Error("Faqat raqam kiriting");
+            }
+            console.log("Yoshingiz:", age);
+        } catch (err) {
+            alert("Xatolik: " + err.massage);
+        }
+
+        const password = document.getElementById("password");
+        const toggle = document.getElementById("togglePassword");
+
+        toggle.addEventListener("click", () => {
+            if (password.type === "password") {
+                password.type = "text";
+                toggle.style.color = "#fff";
+            } else {
+                password.type = "password";
+                toggle.style.color = "#888";
+            }
+        });
+
+
+
+
+    </script>
+</body>
+
+</html>
