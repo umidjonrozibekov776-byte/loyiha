@@ -53,6 +53,10 @@
     border-radius: 20px;
 }
 
+.click2 li a {
+    color: #000;
+}
+
 .btn {
     padding: 7px 15px;
     border: none;
